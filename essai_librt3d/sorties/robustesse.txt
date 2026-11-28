@@ -1,0 +1,55 @@
+3105316 - T490 FLN D050-05-22-R-13.stp | 540 Ko | AUTOMOTIVE_DESIGN | rc=0 | 517 ms | Lecture : 8516 instances en 252 ms, sévérité 2 |  TOL=0 DIM=0
+3191312.stp | 399 Ko | AUTOMOTIVE_DESIGN | rc=0 | 442 ms | Lecture : 6320 instances en 156 ms, sévérité 3 |  TOL=0 DIM=0
+392 41005-10022050A-634571392697480647-1.stp | 182 Ko | AUTOMOTIVE_DESIGN | rc=0 | 491 ms | Lecture : 3657 instances en 85 ms, sévérité 2 |  TOL=0 DIM=0
+5605374 - T490 LNHT 1306PNTR.stp | 425 Ko | AUTOMOTIVE_DESIGN | rc=0 | 548 ms | Lecture : 5703 instances en 148 ms, sévérité 1 | ( 1 ERRORS 0 WARNINGS| TOL=0 DIM=0
+7000000 - SR 34-535-SN.stp | 3 Ko | AUTOMOTIVE_DESIGN | rc=0 | 439 ms | Lecture : 39 instances en 4 ms, sévérité 2 |  TOL=0 DIM=0
+ASSEMBLY_T08-C5_conical_ball_nose_R4.stp | 105 Ko | A | rc=0 | 518 ms | Lecture : 1861 instances en 58 ms, sévérité 0 |  4 ERRORS 0 WARNINGS| TOL=0 DIM=4
+b17021.stp | 44 Ko | CONFIG_CONTROL_DESIGN | rc=0 | 480 ms | Lecture : 1032 instances en 29 ms, sévérité 0 | ( 1 ERRORS 0 WARNINGS| TOL=0 DIM=0
+chuck_3_jaw_AP242_v2.stp | 248 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM | rc=0 | 538 ms | Lecture : 5665 instances en 130 ms, sévérité 0 |  TOL=0 DIM=0
+NIST CTC-01 with PMI.step | 521 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 654 ms | Lecture : 4984 instances en 197 ms, sévérité 3 |  TOL=6 DIM=22
+nist_ctc_03_asme1_ap242-e2.step | 863 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 693 ms | Lecture : 6567 instances en 248 ms, sévérité 3 |  TOL=14 DIM=22
+Exemple.stp | 18 Ko | CUTTING_TOOL_SCHEMA_ARM | rc=0 | 534 ms | Lecture : 25 instances en 12 ms, sévérité 0 |  TOL=0 DIM=0
+F2139.5.12.150.10.stp | 45 Ko | CONFIG_CONTROL_DESIGN | rc=0 | 468 ms | Lecture : 654 instances en 23 ms, sévérité 0 | ( 4 ERRORS 0 WARNINGS| TOL=0 DIM=0
+HOLES.stp | 264 Ko | FEATURE_BASED_PROCESS_PLANNING | rc=0 | 668 ms | Lecture : 5400 instances en 254 ms, sévérité 0 |  13 ERRORS 0 WARNINGS| TOL=0 DIM=0
+KTH_ISO13399_enhanced_AP242_NX_export.stp | 11 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM | rc=0 | 470 ms | Lecture : 161 instances en 16 ms, sévérité 0 |  6 ERRORS 0 WARNINGS| TOL=0 DIM=5
+nist_ctc_01_asme1_ap203.stp | 1162 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 964 ms | Lecture : 17160 instances en 496 ms, sévérité 0 | ( 2 ERRORS 0 WARNINGS| TOL=0 DIM=0
+nist_ctc_01_asme1_ap242-e1.stp | 387 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 635 ms | Lecture : 4350 instances en 174 ms, sévérité 3 |  TOL=6 DIM=8
+nist_ctc_01_asme1_rd.stp | 229 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 595 ms | Lecture : 5325 instances en 137 ms, sévérité 0 | ( 2 ERRORS 0 WARNINGS| TOL=0 DIM=0
+nist_ctc_02_asme1_ap203.stp | 3282 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 1823 ms | Lecture : 46100 instances en 1335 ms, sévérité 3 |  TOL=0 DIM=0
+nist_ctc_02_asme1_ap242-e2.stp | 1934 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 1208 ms | Lecture : 22304 instances en 711 ms, sévérité 3 |  TOL=22 DIM=7
+nist_ctc_02_asme1_rc.stp | 1127 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 1026 ms | Lecture : 20822 instances en 555 ms, sévérité 3 |  TOL=0 DIM=0
+nist_ctc_03_asme1_ap203.stp | 1972 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 1070 ms | Lecture : 25922 instances en 777 ms, sévérité 0 | ( 2 ERRORS 0 WARNINGS| TOL=0 DIM=0
+nist_ctc_03_asme1_ap242-e2.stp | 658 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 520 ms | Lecture : 5920 instances en 227 ms, sévérité 3 |  TOL=13 DIM=9
+nist_ctc_03_asme1_rc.stp | 246 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 434 ms | Lecture : 5560 instances en 143 ms, sévérité 0 | ( 2 ERRORS 0 WARNINGS| TOL=0 DIM=0
+nist_ctc_04_asme1_ap203.stp | 1356 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 943 ms | Lecture : 22759 instances en 632 ms, sévérité 3 |  TOL=0 DIM=0
+nist_ctc_04_asme1_ap242-e1.stp | 1257 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 888 ms | Lecture : 20456 instances en 580 ms, sévérité 3 |  TOL=7 DIM=10
+nist_ctc_04_asme1_rd.stp | 774 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 704 ms | Lecture : 14668 instances en 403 ms, sévérité 3 |  TOL=0 DIM=0
+nist_ctc_05_asme1_ap203.stp | 1044 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 756 ms | Lecture : 15520 instances en 451 ms, sévérité 0 | ( 2 ERRORS 0 WARNINGS| TOL=0 DIM=0
+nist_ctc_05_asme1_ap242-e1.stp | 857 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 700 ms | Lecture : 13394 instances en 399 ms, sévérité 1 | ( 5 ERRORS 0 WARNINGS| TOL=10 DIM=6
+nist_ctc_05_asme1_rd.stp | 319 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 476 ms | Lecture : 6681 instances en 180 ms, sévérité 3 |  TOL=0 DIM=0
+nist_ftc_06_asme1_ap242-e2.stp | 1925 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 776 ms | Lecture : 10034 instances en 478 ms, sévérité 3 |  TOL=28 DIM=24
+nist_ftc_06_asme1_rd.stp | 217 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 421 ms | Lecture : 4992 instances en 129 ms, sévérité 0 | ( 2 ERRORS 0 WARNINGS| TOL=0 DIM=0
+nist_ftc_07_asme1_ap242-e2.stp | 1443 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 871 ms | Lecture : 17010 instances en 569 ms, sévérité 3 |  TOL=27 DIM=17
+nist_ftc_07_asme1_rd.stp | 393 Ko | CONFIG_CONTROL_DESIGN | rc=0 | 497 ms | Lecture : 7792 instances en 204 ms, sévérité 3 |  TOL=0 DIM=0
+nist_ftc_08_asme1_ap242-e1-tg.stp | 2070 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 816 ms | Lecture : 12630 instances en 485 ms, sévérité 3 |  TOL=0 DIM=0
+nist_ftc_08_asme1_ap242-e2.stp | 4611 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 1030 ms | Lecture : 10072 instances en 732 ms, sévérité 2 |  TOL=33 DIM=10
+nist_ftc_08_asme1_rc.stp | 440 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 512 ms | Lecture : 7990 instances en 214 ms, sévérité 3 |  TOL=0 DIM=0
+nist_ftc_09_asme1_ap242-e1.stp | 1841 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 983 ms | Lecture : 15393 instances en 532 ms, sévérité 3 |  TOL=31 DIM=27
+nist_ftc_09_asme1_rd.stp | 257 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 604 ms | Lecture : 5848 instances en 152 ms, sévérité 3 |  TOL=0 DIM=0
+nist_ftc_10_asme1_ap242-e2.stp | 1835 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 1144 ms | Lecture : 21230 instances en 688 ms, sévérité 3 |  TOL=40 DIM=26
+nist_ftc_10_asme1_rb.stp | 316 Ko | CONFIG_CONTROL_DESIGN | rc=0 | 616 ms | Lecture : 6433 instances en 168 ms, sévérité 3 |  TOL=0 DIM=0
+nist_ftc_11_asme1_ap242-e1.stp | 1134 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 536 ms | Lecture : 1002 instances en 117 ms, sévérité 1 | ( 1 ERRORS 0 WARNINGS| TOL=4 DIM=6
+nist_ftc_11_asme1_rb.stp | 7 Ko | CONFIG_CONTROL_DESIGN | rc=0 | 441 ms | Lecture : 164 instances en 8 ms, sévérité 3 |  TOL=0 DIM=0
+nist_ctc_01_asme1_rd.stp | 229 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 560 ms | Lecture : 5325 instances en 138 ms, sévérité 0 | ( 2 ERRORS 0 WARNINGS| TOL=0 DIM=0
+nist_ctc_02_asme1_rc.stp | 1127 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 1035 ms | Lecture : 20822 instances en 568 ms, sévérité 3 |  TOL=0 DIM=0
+nist_ctc_03_asme1_rc.stp | 246 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 603 ms | Lecture : 5560 instances en 143 ms, sévérité 0 | ( 2 ERRORS 0 WARNINGS| TOL=0 DIM=0
+nist_ctc_04_asme1_rd.stp | 774 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 858 ms | Lecture : 14668 instances en 391 ms, sévérité 3 |  TOL=0 DIM=0
+nist_ctc_05_asme1_rd.stp | 319 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 624 ms | Lecture : 6681 instances en 176 ms, sévérité 3 |  TOL=0 DIM=0
+RG_DN100_4_Eng.step | 8854 Ko |  | rc=0 | 2988 ms | Lecture : 79529 instances en 2470 ms, sévérité 0 | ( 2 ERRORS 0 WARNINGS| TOL=0 DIM=0
+Scania_cutting_tool_assembly_AP242.stp | 1240 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM | rc=0 | 1001 ms | Lecture : 18674 instances en 536 ms, sévérité 1 | ( 3 ERRORS 0 WARNINGS| TOL=0 DIM=6
+SL-266LFG-323222-16-634564710885797800-1.stp | 304 Ko | AP203_CONFIGURATION_CONTROLLED_3D_DESIGN_OF_MECHANICAL_PARTS_AND_ASSEMBLIES_MIM_LF | rc=0 | 593 ms | Lecture : 5479 instances en 148 ms, sévérité 0 | ( 2 ERRORS 0 WARNINGS| TOL=0 DIM=0
+nist_ctc_01_asme1_ap242-e1.stp | 387 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 616 ms | Lecture : 4350 instances en 173 ms, sévérité 3 |  TOL=6 DIM=8
+nist_ctc_05_asme1_ap242-e1.stp | 857 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 845 ms | Lecture : 13394 instances en 391 ms, sévérité 1 | ( 5 ERRORS 0 WARNINGS| TOL=10 DIM=6
+nist_ftc_11_asme1_ap242-e2.stp | 1900 Ko | AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF | rc=0 | 610 ms | Lecture : 2032 instances en 220 ms, sévérité 3 |  TOL=4 DIM=6
+test.stp | 6 Ko | CONFIG_CONTROL_DESIGN | rc=0 | 445 ms | Lecture : 108 instances en 6 ms, sévérité 0 | ( 2 ERRORS 0 WARNINGS| TOL=0 DIM=0
+test_B.stp | 1 Ko | CUTTING_TOOL_SCHEMA_ARM | rc=0 | 454 ms | Lecture : 24 instances en 4 ms, sévérité 3 |  TOL=0 DIM=0
