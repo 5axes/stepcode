@@ -1,0 +1,49 @@
+Reading Data from ../Projet_Outil/Exemple/DraftWright-IO/nist_ctc_03_asme1_ap242-e2.step...
+
+HEADER read:
+
+FIRST PASS complete:  6567 instances created.
+  0  ERRORS	  0  WARNINGS
+
+
+SECOND PASS complete:  6567 instances valid.
+  0  ERRORS	  0  WARNINGS
+
+Finished reading file.
+
+TOL;#35;Surface_Profile_Tolerance;Profile tolerance of any surface.2;0.01;inch;0.254
+TOL;#36;Angularity_Tolerance;Angularity.1;0.04;inch;1.016
+TOL;#37;Flatness_Tolerance+Geometric_Tolerance+Geometric_Tolerance_With_Defined_Area_Unit+Geometric_Tolerance_With_Defined_Unit;Flatness.1;0.005;inch;0.127
+TOL;#38;Geometric_Tolerance+Geometric_Tolerance_With_Datum_Reference+Surface_Profile_Tolerance;Position surfacic profile.2;0.06;inch;1.524
+TOL;#39;Geometric_Tolerance+Geometric_Tolerance_With_Datum_Reference+Surface_Profile_Tolerance;Position surfacic profile.1;0.03;inch;0.762
+TOL;#40;Geometric_Tolerance+Geometric_Tolerance_With_Datum_Reference+Geometric_Tolerance_With_Modifiers+Position_Tolerance;Position.3;0.05;inch;1.27
+TOL;#41;Geometric_Tolerance+Geometric_Tolerance_With_Datum_Reference+Geometric_Tolerance_With_Modifiers+Position_Tolerance;Position.4;0.05;inch;1.27
+TOL;#42;Geometric_Tolerance+Geometric_Tolerance_With_Datum_Reference+Position_Tolerance;Position.1;0.02;inch;0.508
+TOL;#43;Geometric_Tolerance+Geometric_Tolerance_With_Datum_Reference+Position_Tolerance;Position.5;0.06;inch;1.524
+TOL;#44;Geometric_Tolerance+Geometric_Tolerance_With_Datum_Reference+Position_Tolerance;Position.6;0.08;inch;2.032
+TOL;#45;Geometric_Tolerance+Geometric_Tolerance_With_Datum_Reference+Position_Tolerance;Position.8;0.03;inch;0.762
+TOL;#79;Perpendicularity_Tolerance;Perpendicularity.1;0.01;inch;0.254
+TOL;#80;Perpendicularity_Tolerance;Perpendicularity.2;0.01;inch;0.254
+TOL;#6152;Geometric_Tolerance+Geometric_Tolerance_With_Datum_Reference+Geometric_Tolerance_With_Modifiers+Position_Tolerance;;0.76;MILLIMETRE;0.76
+DIM;#263;Dimensional_Size;diameter;11.1252;-0.127;0.127;inch
+DIM;#264;Dimensional_Size;diameter;11.1252;-0.127;0.127;inch
+DIM;#265;Dimensional_Size;diameter;15.875;-0.127;0.127;inch
+DIM;#266;Dimensional_Size;diameter;11.1252;-0.127;0.127;inch
+DIM;#267;Dimensional_Size;diameter;50.8;-0.254;0.254;inch
+DIM;#268;Dimensional_Size;diameter;38.1;-0.127;0.127;inch
+DIM;#97;Dimensional_Location;linear distance;19.05;nan;nan;inch
+DIM;#270;Dimensional_Size;thickness;20.828;-1.524;1.524;inch
+DIM;#271;Dimensional_Size;diameter;27.051;-0.0762;0.0762;inch
+DIM;#6093;Dimensional_Size;diameter;4.7625;nan;nan;MILLIMETRE
+DIM;#6099;Dimensional_Location;linear distance;203.2;nan;nan;MILLIMETRE
+DIM;#6103;Dimensional_Location;linear distance;447.345;nan;nan;MILLIMETRE
+DIM;#6107;Dimensional_Location;linear distance;44.45;nan;nan;MILLIMETRE
+DIM;#6111;Dimensional_Location;linear distance;97.6401;nan;nan;MILLIMETRE
+DIM;#6115;Dimensional_Location;linear distance;186.54;nan;nan;MILLIMETRE
+DIM;#6119;Dimensional_Location;linear distance;211.458;nan;nan;MILLIMETRE
+DIM;#6123;Dimensional_Location;linear distance;128.908;nan;nan;MILLIMETRE
+DIM;#6127;Dimensional_Location;linear distance;356.921;nan;nan;MILLIMETRE
+DIM;#6131;Dimensional_Location;linear distance;331.521;nan;nan;MILLIMETRE
+DIM;#6135;Dimensional_Location;linear distance;96.774;nan;nan;MILLIMETRE
+DIM;#6139;Dimensional_Location;linear distance;242.722;nan;nan;MILLIMETRE
+DIM;#6143;Dimensional_Location;linear distance;485.445;nan;nan;MILLIMETRE

@@ -1,0 +1,41 @@
+Reading Data from ../Projet_Outil/Exemple/DraftWright-IO/NIST CTC-01 with PMI.step...
+
+HEADER read:
+
+FIRST PASS complete:  4984 instances created.
+  0  ERRORS	  0  WARNINGS
+
+
+SECOND PASS complete:  4984 instances valid.
+  0  ERRORS	  0  WARNINGS
+
+Finished reading file.
+
+TOL;#21;Geometric_Tolerance+Geometric_Tolerance_With_Datum_Reference+Position_Tolerance;Position.1;0.75;mm;0.75
+TOL;#22;Geometric_Tolerance+Geometric_Tolerance_With_Datum_Reference+Position_Tolerance;Position.2;0.75;mm;0.75
+TOL;#26;Geometric_Tolerance+Geometric_Tolerance_With_Datum_Reference+Surface_Profile_Tolerance;Position surfacic profile.3;1.25;mm;1.25
+TOL;#27;Geometric_Tolerance+Geometric_Tolerance_With_Datum_Reference+Surface_Profile_Tolerance;Position surfacic profile.2;0.5;mm;0.5
+TOL;#56;Perpendicularity_Tolerance;Perpendicularity.1;1.5;mm;1.5
+TOL;#57;Flatness_Tolerance;Flatness.1;0.2;mm;0.2
+DIM;#120;Dimensional_Size;diameter;35;-0.2;0;mm
+DIM;#121;Dimensional_Size;diameter;35;0;0.2;mm
+DIM;#122;Dimensional_Size;diameter;20;-0.1;0.05;mm
+DIM;#123;Dimensional_Size;diameter;20;-0.05;0.1;mm
+DIM;#124;Dimensional_Size;diameter;35;nan;nan;mm
+DIM;#125;Dimensional_Size;diameter;35;nan;nan;mm
+DIM;#33;Angular_Location;angle;60;-0.5;0.5;degree
+DIM;#128;Dimensional_Size;diameter;25;-0.15;0.15;mm
+DIM;#4463;Dimensional_Size;curve length;45;nan;nan;MILLIMETRE
+DIM;#4467;Dimensional_Location;linear distance;320;nan;nan;MILLIMETRE
+DIM;#4471;Dimensional_Location;linear distance;90;nan;nan;MILLIMETRE
+DIM;#4475;Dimensional_Location;linear distance;650;nan;nan;MILLIMETRE
+DIM;#4479;Dimensional_Location;linear distance;350;nan;nan;MILLIMETRE
+DIM;#4483;Dimensional_Location;linear distance;430;nan;nan;MILLIMETRE
+DIM;#4487;Dimensional_Location;linear distance;370;nan;nan;MILLIMETRE
+DIM;#4491;Dimensional_Location;linear distance;400;nan;nan;MILLIMETRE
+DIM;#4495;Dimensional_Location;linear distance;800;nan;nan;MILLIMETRE
+DIM;#4499;Dimensional_Location;linear distance;150;nan;nan;MILLIMETRE
+DIM;#4503;Dimensional_Location;linear distance;225;nan;nan;MILLIMETRE
+DIM;#4507;Dimensional_Location;linear distance;450;nan;nan;MILLIMETRE
+DIM;#4511;Dimensional_Location;linear distance;25;nan;nan;MILLIMETRE
+DIM;#4515;Dimensional_Location;linear distance;50;nan;nan;MILLIMETRE
